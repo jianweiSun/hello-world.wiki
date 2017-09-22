@@ -27,6 +27,7 @@
 
   * **Code:** 400 BAD REQUEST  
     **Content:**  
+
     _Invalid json format_  
     `{"errors": "Invalid json format."}`  
 
