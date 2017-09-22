@@ -25,16 +25,16 @@
         "quantity": 1(integer)
     }
 ],
-    "email": "service@citiesocial.com"(email),
+    "email": "service@citiesocial.com"(string, must be valid email format),
     "shipping_address": {
-        "first_name": "小明"(string),
+        "first_name": "小明"(string), 
         "last_name": "王"(string),
-        "title": "先生"(title),
-        "zip": "100"(zip),
+        "title": "先生"(string, must be "先生", "小姐" or ""),
+        "zip": "100"(string, must be numbers which length is 3 or 5),
         "city": "台北市"(string),
         "address1": "中正區"(string),
         "address2": "八德路一段"(string),
-        "phone": "0912345678"(phone)
+        "phone": "0912345678"(string, only numbers, +, -, (, ), # are allowed.)
     },
     "transaction_amount": 30(integer)
 }
@@ -45,9 +45,6 @@
     **Content:** As sample success response below.
 
 * **Error Response:**
-
-  * **Code:** 401 UNAUTHORIZED  
-    **Content:** `{"message": "Unauthorized access"}`
 
   * **Code:** 400 BAD REQUEST  
   * **Content:**  
@@ -61,45 +58,11 @@
     **Unable to claim inventory, please refresh variant inventory.**  
     `{"errors": "Unable to claim inventory."}`  
 
-    **General format error** 
-```
-{
-    `"errors": "transaction_amount is required"`
-}
-```
-```
-{
-    "errors": "no_need_test is not valid property name."
-}
-```
-```
-{
-    "errors": {
-        "line_items": {
-            "variant_id": "integer is required."
-        }
-    }
-}
-```
-```
-{
-    "errors": {
-        "shipping_address": {
-            "title": "title is restricted to only \"先生\", \"小姐\" and \"\"(empty string)."
-        }
-    }
-}
-```
-```
-{
-    "errors": {
-        "shipping_address": {
-            "zip": "zip is not valid."
-        }
-    }
-}
-```
+  * **Code:** 401 UNAUTHORIZED  
+    **Content:** `{"message": "Unauthorized access"}`
 
+  * **Code:** 405 METHOD NOT ALLOWED  
+    **Content:** `"POST is required."`
 
 * **Sample Successful Response:**
 ```
