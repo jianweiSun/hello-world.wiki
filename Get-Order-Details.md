@@ -2,7 +2,7 @@
 
 * **URL**
 
-  /orders/{{order-id}}/
+  /orders/{{ order-id }}/
 
 * **Method:**
 
