@@ -30,7 +30,7 @@
         "first_name": "小明"(string), 
         "last_name": "王"(string),
         "title": "先生"(string, must be "先生", "小姐" or ""),
-        "zip": "100"(string, must be numbers with length is 3 or 5),
+        "zip": "100"(string, must be numbers whose length is 3 or 5),
         "city": "台北市"(string),
         "address1": "中正區"(string),
         "address2": "八德路一段"(string),
