@@ -52,6 +52,9 @@
     **Invalid json format**  
     `{"errors": "Invalid json format."}`  
 
+    **Variant id is not valid, please check variant_id is right.**  
+    `{"errors": "variant_id is not valid."}`  
+
     **Price validation failed, please refresh price for variant.**  
     `{"errors": "total_price:30 does not equal transaction_amount:50"}`  
 
